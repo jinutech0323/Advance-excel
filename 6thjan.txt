@@ -1,0 +1,35 @@
+[Green][>=35]"pass";[Red][<35]"fail"
+
+[Green][>=35]"pass"-#;[Red][<35]"fail"-#
+
+[Green][>=35]"pass 👍"-#;[Red][<35]"fail 👎"-#
+
+=$J28>35
+
+
+if
+=IF(I44>35,"pass","fail")
+AND
+=IF(AND(H44>35,I44>35),"pass","fail")
+OR
+=IF(OR(H44>35,I44>35),"pass","fail")
+IFERROR
+=IFERROR(N30+O30,"invalid data")
+
+sumif
+=SUMIF(G44:G50,I41,H44:H50)
+
+sumifs
+=SUMIFS(E9:E14,C9:C14,"chennai",D9:D14,"male")
+
+countif
+=COUNTIF(G44:G50,"female")
+
+countifs
+=COUNTIFS(C9:C14,"chennai",D9:D14,"male")
+
+averageif
+
+averageifs
+
+=$D8=$G$6
