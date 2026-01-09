@@ -1,0 +1,277 @@
+What is Excel? (Definition)
+
+Microsoft Excel is a spreadsheet software used to store, organize, calculate, analyze, and visualize data using rows, columns, formulas, and functions.
+
+Simple words:
+Excel is a digital notebook + calculator + data analyzer.
+----------------------------------------------------------------------
+Why Do We Need Excel?
+
+Handle large amounts of data
+Perform fast calculations
+Reduce manual errors
+Create reports, summaries, and charts
+Improve productivity in offices
+------------------------------------------------------
+Used in:
+Companies
+Banks
+Schools
+Hospitals
+IT & Non-IT jobs
+-------------------------------------------------
+Purpose of Excel
+Data entry and storage
+Calculations (salary, marks, expenses)
+Data analysis (profit, loss, trends)
+Reporting and decision making
+-----------------------------------------------
+Future Scope of Excel
+Excel is still widely used in 2026
+Required skill for:
+Data Analyst
+Accountant
+Admin Officer
+HR Executive
+Business Analyst
+
+Excel + Power BI + SQL = High-demand combo
+----------------------------------------------------------------------
+What is Power BI?
+
+Power BI is a business intelligence (BI) tool developed by Microsoft that is used to analyze data and create interactive visual reports and dashboards.
+
+Simple meaning:
+Power BI converts raw data into visual stories (charts, graphs, dashboards).
+-----------------------------------------------------------------------------------
+What is SQL?
+
+SQL (Structured Query Language) is a language used to store, retrieve, update, and manage data in databases.
+
+Simple meaning:
+SQL is used to talk to databases.
+-----------------------------------------------------------------
+Excel vs Power BI vs SQL (Simple Comparison)
+Tool	Purpose
+Excel	Data entry & basic analysis
+SQL	Data storage & retrieval
+Power BI	Data visualization & dashboards
+
+Excel → Calculator + Sheet
+
+SQL → Database brain
+
+Power BI → Business dashboard
+-------------------------------------------------------------------
+Advantages
+Easy to learn
+Fast calculations
+Powerful formulas
+Visual reports (charts)
+Widely accepted tool
+
+Disadvantages
+Not good for very large databases
+Manual mistakes possible
+Limited multi-user control
+Heavy files may become slow
+
+-----------------------------------------------------------------------
+Cell Reference
+
+Definition:
+Cell reference is the address of a cell (Column + Row).
+
+Types:
+Type	Example	Use
+Relative	A1	Changes when copied
+Absolute	$A$1	Fixed value ->cell oda reference lock agama iruntha->row col lock pannanum using dollar $
+Mixed	A$1 / $A1	Partial lock->thevayana area va lock panvoem
+
+Realistic Example
+Salary sheet:
+Basic salary fixed → $B$2
+Monthly allowance changes → C2
+
+Student Task
+Create a table:
+Name
+Basic Salary
+HRA
+Total Salary
+Use absolute reference for basic salary.
+--------------------------------------------------------------------------
+shortcuts:
+ctrl+A ->select
+B->bold
+C->copy
+d->fill down
+e->flash fill -> reference vachi pandrathu
+f->find
+G->goto -> first blank -> then goto->blank->type->ctrl+enter
+h->replace
+i->italic
+j->shape text->shape-> instead of add text just ctrl+j
+k->hyperlink->linkya generate agum
+l->create table
+n-.new workbook
+o->open
+p->print
+r->fill right
+s->save
+t->create table
+u->underline
+v->paste
+w->close the workbook
+x->cut
+y->redo
+z->undo
+
+ctrl+pageup->next sheet
+ctrl+pagedown->prev sheet
+ctrl+;->current date
+ctrl+shift+;->current time
+ctrl+` -> too see formula-> ` grave accent
+ctrl+' -> move formula from one line to another 
+ctrl+f1 -> ribbon ya hide and un hide panikalam
+ctrl+home -> just come back to the first col first row 
+ctrl+end->kadasii cell ku navigate agi varum
+fun+f12 -> save as
+ctrl+space -> entire col
+shift+space->entire row
+ctrl+shift+l -> filter
+alt + -> auto sum
+-----------------------------------------------------------------------------------------
+Basic Formulas
+formula->as a usera oru equation build pandroem
+function->predefined function in excel
+
+either you can use sum or alt+=
+Common Formulas
+=SUM()
+=PRODUCT()
+=QUOTIENT()
+=MOD()
+=AVERAGE()
+
+paste special ->another method ctrl+alt+v
+
+=MAX()
+=MIN()
+=COUNT() ->only numeric
+=COUNTA()
+
+Realistic Example
+Student marks:
+Total marks → =SUM(B2:F2)
+Average → =AVERAGE(B2:F2)
+
+Student Task
+Create 5 students mark sheet and calculate:
+Total
+Average
+Highest mark
+----------------------------------------------------------------------
+Named Ranges
+Definition
+Named Range allows us to give a meaningful name to a cell or range.
+
+type name-> formula->define name->then in another sheet->it will reflect
+a1 b1 nu irukurathuku pathila meaningfull name ya mathurathu
+Student Task
+Create:
+Name range → BonusRate
+Use it in salary calculation
+-------------------------------------------------------------------
+Multi-Sheet Linkage-Definition
+
+Linking data between multiple worksheets.
+Syntax
+=Sheet2!B2
+
+click in new sheet --> main sheet la update pannuna entire sheet ku update agirum
+oru data matyum select pannuna pothum
+
+Realistic Example
+Sheet1 → Employee Details
+Sheet2 → Salary Calculation
+Sheet3 → Summary Report
+
+Student Task
+Link Employee Name from Sheet1 to Sheet2
+----------------------------------------------------------------------------
+Advanced Formatting
+Custom Number Formats
+Format	Example
+Currency	₹10,000
+Percentage	15%
+
+Date	25-12-2026
+dd ->date
+ddd=>short form of day
+dddd->full day
+mm->month
+mmm->short month
+mmmm->full month name
+yy-> last 2 number in year
+yyy-> full year
+
+Phone	98765-43210
+ctrl+1->custom->+91#
+
+text
+@
+
+[Red][<50]#;[Green][>50]#
+[Red][<50]"fail";[Green][>50]"pass"
+windows+.->for emoji
+
+
+5pcs -> 10 -> we cannot multiply
+in custom we need to add
+#"pcs" automaticaaly it will generate
+[Red][<50]"fail👎";[Green][>50]"pass👍"
+
+Realistic Example
+
+Salary should show ₹
+Attendance should show %
+
+Student Task
+Format:
+Salary column as ₹
+Attendance as %
+--------------------------------------------------------------------
+Conditional Formatting (Basic)
+Definition
+Automatically formats cells based on conditions.
+
+Examples
+Marks < 35 → Red
+Salary > 50,000 → Green
+Attendance < 75% → Highlight
+
+Realistic Example
+Teacher checking failed students
+HR checking low attendance
+
+Student Task
+Apply:
+Red color for marks below 40
+Green for above 70
+----------------------------------------------------
+Real-World Mini Project
+Project: Employee Salary Report
+Columns:
+Name
+Department
+Basic Salary
+HRA
+Bonus
+Total Salary
+Use:
+Formulas
+Named Range
+Conditional Formatting
+Multi-sheet linking
+-----------------------------------------------------------------------------------------
